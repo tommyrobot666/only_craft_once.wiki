@@ -7,11 +7,14 @@ The config file is generated when the game is first opened (if there's no file).
 
 The config is structured 
 `[{id:String,max:int},{id:String,max:int},{id:String,max:int},{id:String,max:int}]`
-id -> The id of the item, writen as <modId>:<itemName>
+
+id -> The id of the item, writen as \<modId>:\<itemName> ,
 max -> the maximum amount of that item that can be crafted
 
 ***
 
 Here's an example,
+
 <img width="450" height="127" alt="Screenshot 2026-02-16 035130" src="https://github.com/user-attachments/assets/03efccf8-982d-4a06-a414-1e173f2c62d1" />
+
 This is the default config, it only allows 3 maces to be crafted.
